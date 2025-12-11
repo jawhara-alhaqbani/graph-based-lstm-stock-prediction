@@ -47,22 +47,3 @@ The Graph-Based LSTM model demonstrates improved stability and prediction accura
 
 Predicted outputs and evaluation results are available in the Excel file included in this repository.
 
----
-
-## 📂 Repository Structure
-
----
-
-## 👩‍💻 Team
-This project was developed as part of an academic course under the supervision of **Dr. Padmaja**.
-
-Team Members:
-- Jumana AlDurayhim  
-- Reema Alsaeed  
-- Jawhara Alhaqbani  
-
----
-
-## ✅ Notes
-This repository is intended for academic and educational purposes.  
-All experiments and results are fully reproducible using the provided notebook.
